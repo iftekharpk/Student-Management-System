@@ -1,0 +1,16 @@
+/build/
+*.user
+*.user.*
+*.pro.user
+*.qbs.user
+CMakeSettings.json
+.DS_Store
+Thumbs.db
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.pdb
+*.ilk
